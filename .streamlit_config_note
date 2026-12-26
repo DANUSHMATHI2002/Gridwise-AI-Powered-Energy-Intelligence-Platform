@@ -1,0 +1,2 @@
+For Streamlit Community Cloud, deploy Home.py as the app entrypoint.
+Add OPENAI_API_KEY in the app Secrets panel if you want LLM synthesis.

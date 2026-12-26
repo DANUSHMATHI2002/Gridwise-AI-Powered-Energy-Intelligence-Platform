@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+.DS_Store
+*.pyc
+project_a_energy_forecasting/data/raw/*
+project_a_energy_forecasting/data/processed/*
+project_a_energy_forecasting/reports/generated/*
+project_a_energy_forecasting/models/*
+project_b_energy_market_agent/data/uploads/*
+project_b_energy_market_agent/data/index/*

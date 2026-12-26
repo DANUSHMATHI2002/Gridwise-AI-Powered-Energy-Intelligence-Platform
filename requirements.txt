@@ -1,0 +1,12 @@
+# Unified AETHER application dependencies
+streamlit>=1.38,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+plotly>=5.24,<7
+requests>=2.32,<3
+joblib>=1.4,<2
+pypdf>=5,<6
+python-dotenv>=1,<2
+openai>=1.50,<3
+pytest>=8,<9
