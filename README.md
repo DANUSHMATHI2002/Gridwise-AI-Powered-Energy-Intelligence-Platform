@@ -1,4 +1,4 @@
-# AETHER — AI-Powered Energy Intelligence Platform
+# Gridwise — AI-Powered Energy Intelligence Platform
 
 A single integrated application for European power-system forecasting and evidence-grounded energy-market research. The platform brings together two connected workspaces under one dark, trading-terminal-inspired interface.
 
